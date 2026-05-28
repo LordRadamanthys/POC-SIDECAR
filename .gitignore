@@ -1,0 +1,7 @@
+# binaries
+sidecar/sidecar
+service-a/service-a
+
+# local build artifacts
+*.test
+*.out
